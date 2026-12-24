@@ -1,0 +1,6 @@
+# Runtime dependencies for the music-generation pipeline.
+# Tested with TensorFlow 2.22 (Keras 3) and music21 10.x on Python 3.11.
+# If you do not need GPU support, `pip install tensorflow-cpu` works as well.
+tensorflow>=2.13,<3
+numpy>=1.23
+music21>=8.0

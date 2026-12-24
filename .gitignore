@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Datasets and generated artifacts (keep the repository small)
+data/
+models/
+output/
+
+# MIDI datasets are large; force-add with `git add -f` if you want to track one
+*.mid
+*.midi
+
+# OS
+.DS_Store
